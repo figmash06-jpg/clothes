@@ -1,0 +1,882 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kiwi+Maru&display=swap');
+
+*{
+   
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1600px;
+    padding: 0 20px;
+
+}
+
+.header-first{
+
+    width: 1600px;
+    height: 100px;
+    background-color: #F5F5F5;
+    justify-content: center;
+    align-items: center;
+    gap: 429px;
+
+}
+
+.flex{
+
+    display: flex;
+
+}
+
+ul {
+
+    list-style: none;
+
+}
+
+/* -------------------------------header------------------------------- */
+
+.hearer-first-texts ul{
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+a {
+
+    text-decoration: none;
+
+}
+
+.hearer-first-texts a{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 130%;
+
+}
+
+.kids{
+
+    color: #121212;
+
+}
+
+.inshi{
+
+    color: #736A6A;
+
+}
+
+.vin{
+
+    color: #121212;
+    width: 36px;
+    height: 21px;
+    border-bottom: 1px solid #121212;
+
+}
+
+
+.header-first-zagolovok h2{
+
+    font-family: "Kiwi Maru", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #121212;
+    font-style: Regular;
+    line-height: 150%;
+
+}
+
+.header-first-icons{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.header-first-icons img{
+
+    width: 27px;
+    height: 27px;
+
+}
+
+.header-second-texts ul{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 63px;
+
+}
+
+.header-second{
+
+    background-color: #121212;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 1600px;
+    height: 50px;
+
+}
+
+.header-second-texts a{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #F5F5F5;
+    font-style: bold;
+    line-height: 130%;
+
+}
+
+/* -------------------------------section-1------------------------------- */
+
+.sec1-wrap{
+
+    width: 1600px;
+    height: 850px;
+    background-image: url(./img/Rectangle\ 31.png);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+}
+
+.sec1-texts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 56px; 
+    margin-bottom: 70px; 
+}
+
+.sec1-texts h2 {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 130%;
+    color: #F5F5F5;
+    margin: 0;
+}
+
+.sec1-buy {
+    width: 150px;
+    height: 39px;
+    border-bottom: 1px solid #F5F5F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec1-buy p {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 140%;
+    color: #F5F5F5;
+    margin: 0;
+}
+
+
+/* -------------------------------section-2------------------------------- */
+
+.sec2-wrap{
+
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 90px;
+    margin-bottom: 74px;
+
+}
+
+.sec2-logos{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    gap: 38px;
+
+}
+
+.sec2-wrap :nth-child(1){
+
+    width: 15px;
+    height: 25px;
+
+}
+
+.sec2-wrap :nth-child(3){
+
+    width: 15px;
+    height: 25px;
+
+}
+
+.sec2-logos :nth-child(1){
+
+    width: 146px;
+    height: 100px;
+
+}
+
+.sec2-logos :nth-child(2){
+
+    width: 172px;
+    height: 82px;
+
+}
+
+.sec2-logos :nth-child(3){
+
+    width: 198px;
+    height: 120px;
+
+}
+
+.sec2-logos :nth-child(4){
+
+    width: 198px;
+    height: 120px;
+
+}
+
+.sec2-logos :nth-child(5){
+
+    width: 198px;
+    height: 120px;
+
+}
+
+.sec2-logos :nth-child(6){
+
+    width: 198px;
+    height: 120px;
+
+}
+
+/* -------------------------------section-3------------------------------- */
+
+
+.sec3-wrap{
+
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 80px;
+
+}
+
+.vlivo1{
+
+    width: 15px;
+    height: 25px;
+
+}
+
+.vpravo2{
+
+    width: 15px;
+    height: 25px;
+
+}
+
+.sec3-kartky{
+
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sec3-kartka1{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 138.png);
+    padding: 25px 0px 30px 20px; 
+
+}
+
+.sec3-kartka2{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 139.png);
+    padding: 25px 0px 30px 20px; 
+
+}
+
+.sec3-kartka3{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 140.png);
+    padding: 25px 0px 30px 20px; 
+
+}
+
+.sec3-kartka4{
+
+    width: 293px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 141.png);
+    padding: 25px 0px 30px 20px; 
+
+}
+
+.sec3-kartka1 h2{
+
+    font-weight: 700;
+    font-size: 24px;
+    font-style: bold;
+    line-height: 140%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+
+}
+
+.sec3-kartka1-p p{
+
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    line-height: 130%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+    
+
+}
+
+.sec3-kartka1-p{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #F5F5F5;
+    width: 105px;
+    height: 21px;
+    margin-top: 287px;
+
+}
+
+.sec3-kartka2 h2{
+
+    font-weight: 700;
+    font-size: 24px;
+    font-style: bold;
+    line-height: 140%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+
+}
+
+.sec3-kartka2-p p{
+
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    line-height: 130%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+    
+
+}
+
+.sec3-kartka2-p{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #F5F5F5;
+    width: 105px;
+    height: 21px;
+    margin-top: 287px;
+
+}
+
+
+.sec3-kartka3 h2{
+
+    font-weight: 700;
+    font-size: 24px;
+    font-style: bold;
+    line-height: 140%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+
+}
+
+.sec3-kartka3-p p{
+
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    line-height: 130%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+    
+
+}
+
+.sec3-kartka3-p{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #F5F5F5;
+    width: 105px;
+    height: 21px;
+    margin-top: 287px;
+
+}
+
+.sec3-kartka4 h2{
+
+    font-weight: 700;
+    font-size: 24px;
+    font-style: bold;
+    line-height: 140%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+
+}
+
+.sec3-kartka4-p p{
+
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    line-height: 130%;
+    font-family: "Inter", sans-serif;
+    color: #F5F5F5;
+    
+
+}
+
+.sec3-kartka4-p{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #F5F5F5;
+    width: 105px;
+    height: 21px;
+    margin-top: 287px;
+
+}
+
+/* -------------------------------section-4------------------------------- */
+
+
+.sec4-wrap{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 63px;
+    margin-bottom: 60px;
+
+}
+
+.sec4-wrap a{
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 130%;
+
+}
+
+.sec4-wrap :nth-child(2){
+
+    color: #736A6A;
+
+}
+
+.sec4-wrap :nth-child(3){
+
+    color: #736A6A;
+
+}
+
+.sec4-new a{
+
+    color: #121212;
+
+}
+
+.sec4-new{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 103px;
+    height: 26px;
+    border-bottom: 2px solid #121212;
+
+}
+
+/* -------------------------------section-5------------------------------- */
+
+
+.sec5-wrap{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 79px;
+
+}
+
+.sec5-kartky{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.sec5-kartka1-img{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 144.png);
+    position: relative;
+
+}
+
+.sec5-kartka2-img{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 145.png);
+    position: relative;
+
+}
+
+.sec5-kartka3-img{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 146.png);
+    position: relative;
+
+}
+
+.sec5-kartka4-img{
+
+    width: 310px;
+    height: 400px;
+    background-image: url(./img/Rectangle\ 147.png);
+    position: relative;
+
+}
+
+.sec5-kartka1-img img{
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+}
+
+.sec5-kartka2-img img{
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+}
+
+.sec5-kartka3-img img{
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+}
+
+.sec5-kartka4-img img{
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+}
+
+.sec5-kartka1-texts{
+
+    margin-top: 10px;
+    position: relative;
+
+}
+
+.sec5-kartka1-texts-second{
+
+    position: absolute;
+    left: 76%;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 125%;
+
+}
+
+.sec5-kartka1-texts-first{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: bold;
+    line-height: 130%;
+
+}
+
+
+
+.sec5-kartka2-texts {
+    margin-top: 10px;
+    position: relative;
+}
+
+.sec5-kartka2-texts-first {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 130%;
+}
+
+.sec5-kartka2-texts-second {
+    position: absolute;
+    left: 72.5%;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 125%;
+}
+
+
+.sec5-kartka3-texts {
+    margin-top: 10px;
+    position: relative;
+}
+
+.sec5-kartka3-texts-first {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 130%;
+}
+
+.sec5-kartka3-texts-second {
+    position: absolute;
+    left: 71%;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 125%;
+}
+
+
+.sec5-kartka4-texts {
+    margin-top: 10px;
+    position: relative;
+}
+
+.sec5-kartka4-texts-first {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 130%;
+}
+
+.sec5-kartka4-texts-second {
+    position: absolute;
+    left: 73%;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 125%;
+}
+
+
+/* -------------------------------footer------------------------------- */
+
+
+.footer-wrap{
+
+    background-color: #DED9D9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 97px;
+    width: 1600px;
+    height: 249px;
+
+}
+
+.footer-zagolovok{
+
+    font-family: "Kiwi Maru", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #121212;
+    font-style: Regular;
+    line-height: 150%;
+
+}
+
+.footer-info{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 8px;
+
+}
+
+.footer-info h2{
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #121212;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-info p{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #736A6A;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-catalog{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 8px;
+
+}
+
+.footer-catalog h2{
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #121212;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-catalog p{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #736A6A;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-menu{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 8px;
+
+}
+
+.footer-menu h2{
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #121212;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-menu p{
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #736A6A;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-social{
+
+    align-items: start;
+    display: flex;
+    flex-direction: column;
+    width: 141px;
+    height: 175px;
+    gap: 20px;
+
+}
+
+.footer-social pre{
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #121212;
+    font-style: Regular;
+    line-height: 130%;
+
+}
+
+.footer-icons{
+
+    display: flex;
+    gap: 15px;
+
+}
